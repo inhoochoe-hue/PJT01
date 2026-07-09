@@ -31,12 +31,9 @@ print("\nPMID 목록")
 for pmid in data['esearchresult']['idlist']:
     print(pmid)
 
-#output 폴더 생성
-os.makedirs("output", exist_ok=True)
+#outputs 폴더 생성
+os.makedirs("outputs", exist_ok=True)
 
 #json 파일로 저장
-with open("output/raw_esearch_ai_cancer.json", "w", encoding="utf-8") as f:
+with open("outputs/raw_esearch_ai_cancer.json", "w", encoding="utf-8") as f:
     json.dump(data, f, indent=4, ensure_ascii=False)
-
-
-print("\nraw_esearch_ai_cancer.json 파일이 생성되었습니다.")
