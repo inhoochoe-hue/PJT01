@@ -37,3 +37,5 @@ os.makedirs("outputs", exist_ok=True)
 #json 파일로 저장
 with open("outputs/raw_esearch_ai_cancer.json", "w", encoding="utf-8") as f:
     json.dump(data, f, indent=4, ensure_ascii=False)
+
+#프로젝트 문제1 제출
