@@ -62,3 +62,5 @@ print(f"{max_topic['topic']} : {max_topic['count']}개")
 
 print("\n검색 결과가 가장 적은 주제어")
 print(f"{min_topic['topic']} : {min_topic['count']}개")
+
+#프로젝트 문제2 제출
